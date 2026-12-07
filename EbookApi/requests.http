@@ -1,0 +1,46 @@
+@host = http://localhost:5000
+@token = paste-token-from-login-here
+
+### Sign up
+POST {{host}}/api/auth/signup
+Content-Type: application/json
+
+{ "name": "Alice", "email": "alice@school.edu", "password": "secret123" }
+
+### Log in
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{ "email": "alice@school.edu", "password": "secret123" }
+
+### Forgot password (token is returned and logged for the demo)
+POST {{host}}/api/auth/forgot-password
+Content-Type: application/json
+
+{ "email": "alice@school.edu" }
+
+### Reset password
+POST {{host}}/api/auth/reset-password
+Content-Type: application/json
+
+{ "email": "alice@school.edu", "token": "paste-reset-token", "newPassword": "newsecret123" }
+
+### List books
+GET {{host}}/api/books
+Authorization: Bearer {{token}}
+
+### Book details
+GET {{host}}/api/books/1
+Authorization: Bearer {{token}}
+
+### Borrow
+POST {{host}}/api/books/1/borrow
+Authorization: Bearer {{token}}
+
+### Return
+POST {{host}}/api/books/1/return
+Authorization: Bearer {{token}}
+
+### My borrowed books
+GET {{host}}/api/my/loans
+Authorization: Bearer {{token}}
