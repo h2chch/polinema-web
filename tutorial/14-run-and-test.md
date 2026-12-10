@@ -1,6 +1,6 @@
-# Module 6: Run and Test
+# Module 14: Run and Test
 
-[Previous: Navigation](05-navigation.md) | [Tutorial index](README.md)
+[Previous: Navigation](13-navigation.md) | [Tutorial index](README.md)
 
 ## 12. Build and run
 
@@ -37,4 +37,4 @@ Use Swagger at `http://localhost:5000/swagger` to inspect API responses independ
 
 This is a tutorial, not production authentication. It uses an in-memory store, a demo signing key, reset tokens in API responses, and JWTs in `localStorage`. Production systems need HTTPS, secure secret management, appropriate token storage, secure reset delivery, rate limiting, and server-side authorization. Client-side route guards do not secure an API.
 
-[Previous: Navigation](05-navigation.md) | [Tutorial index](README.md)
+[Previous: Navigation](13-navigation.md) | [Tutorial index](README.md)

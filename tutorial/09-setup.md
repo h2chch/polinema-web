@@ -1,6 +1,6 @@
-# Module 1: Setup
+# Module 9: Setup
 
-[Tutorial index](README.md) | [Next: API Integration](02-api-integration.md)
+[Previous: Routing](08-routing.md) | [Tutorial index](README.md) | [Next: API Integration](10-api-integration.md)
 
 ## 1. Install the tools
 
@@ -63,4 +63,4 @@ npm install
 
 No additional npm packages are required. The CLI also creates `src/main.ts` and `src/index.html`; leave them unchanged. Leave the generated CSS files empty. You will replace the generated root component and routing files below.
 
-[Tutorial index](README.md) | [Next: API Integration](02-api-integration.md)
+[Previous: Routing](08-routing.md) | [Tutorial index](README.md) | [Next: API Integration](10-api-integration.md)

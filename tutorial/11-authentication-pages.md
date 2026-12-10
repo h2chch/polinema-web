@@ -1,6 +1,6 @@
-# Module 3: Authentication Pages
+# Module 11: Authentication Pages
 
-[Previous: API Integration](02-api-integration.md) | [Tutorial index](README.md) | [Next: Ebook Pages](04-ebook-pages.md)
+[Previous: API Integration](10-api-integration.md) | [Tutorial index](README.md) | [Next: Ebook Pages](12-ebook-pages.md)
 
 ## 8. Create the authentication pages
 
@@ -327,4 +327,4 @@ export class ForgotPasswordPage {
 
 The demo API returns a reset token in the response for an existing account; the component puts it into the form. A real application would deliver the token securely instead of returning it in the API response.
 
-[Previous: API Integration](02-api-integration.md) | [Tutorial index](README.md) | [Next: Ebook Pages](04-ebook-pages.md)
+[Previous: API Integration](10-api-integration.md) | [Tutorial index](README.md) | [Next: Ebook Pages](12-ebook-pages.md)

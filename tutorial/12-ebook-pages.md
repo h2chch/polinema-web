@@ -1,6 +1,6 @@
-# Module 4: Ebook Pages
+# Module 12: Ebook Pages
 
-[Previous: Authentication Pages](03-authentication-pages.md) | [Tutorial index](README.md) | [Next: Navigation](05-navigation.md)
+[Previous: Authentication Pages](11-authentication-pages.md) | [Tutorial index](README.md) | [Next: Navigation](13-navigation.md)
 
 ## 9. Create the ebook pages
 
@@ -247,4 +247,4 @@ export class BorrowedBooksPage {
 
 Import `DatePipe` in the component to use `| date`. On successful return, the component reloads the current user's loans.
 
-[Previous: Authentication Pages](03-authentication-pages.md) | [Tutorial index](README.md) | [Next: Navigation](05-navigation.md)
+[Previous: Authentication Pages](11-authentication-pages.md) | [Tutorial index](README.md) | [Next: Navigation](13-navigation.md)

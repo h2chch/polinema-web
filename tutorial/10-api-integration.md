@@ -1,6 +1,6 @@
-# Module 2: API Integration
+# Module 10: API Integration
 
-[Previous: Setup](01-setup.md) | [Tutorial index](README.md) | [Next: Authentication Pages](03-authentication-pages.md)
+[Previous: Setup](09-setup.md) | [Tutorial index](README.md) | [Next: Authentication Pages](11-authentication-pages.md)
 
 ## 4. Define API models
 
@@ -228,4 +228,4 @@ export class EbookApiService {
 
 These methods return observables. The pages subscribe to the requests and update their signals when responses arrive.
 
-[Previous: Setup](01-setup.md) | [Tutorial index](README.md) | [Next: Authentication Pages](03-authentication-pages.md)
+[Previous: Setup](09-setup.md) | [Tutorial index](README.md) | [Next: Authentication Pages](11-authentication-pages.md)
